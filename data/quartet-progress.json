@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-01",
   "released": false,
-  "total": 23,
+  "total": 32,
   "parts": [
     {
       "id": "p01",
@@ -43,34 +43,34 @@
       "id": "p05",
       "title": "Главы 5–6",
       "note": "",
-      "status": "edit",
+      "status": "done",
       "lines": 849,
       "translated": 849,
-      "edited": 0
+      "edited": 849
     },
     {
       "id": "p06",
       "title": "Главы 7–8",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 670,
-      "translated": 0,
-      "edited": 0
+      "translated": 670,
+      "edited": 670
     },
     {
       "id": "p07",
       "title": "Глава 9",
       "note": "",
-      "status": "queue",
+      "status": "edit",
       "lines": 490,
-      "translated": 0,
+      "translated": 490,
       "edited": 0
     },
     {
       "id": "p08",
       "title": "Глава 10",
       "note": "",
-      "status": "queue",
+      "status": "translate",
       "lines": 832,
       "translated": 0,
       "edited": 0

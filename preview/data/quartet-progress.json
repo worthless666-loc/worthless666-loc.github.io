@@ -1,0 +1,160 @@
+{
+  "updated": "2026-12-01",
+  "released": false,
+  "total": 13,
+  "parts": [
+    {
+      "id": "p01",
+      "title": "Пролог и глава 1",
+      "note": "Бен",
+      "status": "done",
+      "lines": 651,
+      "translated": 651,
+      "edited": 651
+    },
+    {
+      "id": "p02",
+      "title": "Глава 2",
+      "note": "Александра",
+      "status": "done",
+      "lines": 932,
+      "translated": 932,
+      "edited": 932
+    },
+    {
+      "id": "p03",
+      "title": "Глава 3",
+      "note": "Корделия",
+      "status": "edit",
+      "lines": 836,
+      "translated": 836,
+      "edited": 0
+    },
+    {
+      "id": "p04",
+      "title": "Глава 4",
+      "note": "Николай",
+      "status": "translate",
+      "lines": 708,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p05",
+      "title": "Главы 5–6",
+      "note": "",
+      "status": "queue",
+      "lines": 849,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p06",
+      "title": "Главы 7–8",
+      "note": "",
+      "status": "queue",
+      "lines": 670,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p07",
+      "title": "Глава 9",
+      "note": "",
+      "status": "queue",
+      "lines": 490,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p08",
+      "title": "Глава 10",
+      "note": "",
+      "status": "queue",
+      "lines": 832,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p09",
+      "title": "Глава 11: сюжет и финал",
+      "note": "",
+      "status": "queue",
+      "lines": 1364,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p10",
+      "title": "Глава 11: квесты Жерома, Юны и Бена",
+      "note": "",
+      "status": "queue",
+      "lines": 944,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p11",
+      "title": "Глава 11: квесты Агаты, Александры и Корделии",
+      "note": "",
+      "status": "queue",
+      "lines": 904,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p12",
+      "title": "Глава 11: квесты Зикарона и Николая",
+      "note": "",
+      "status": "queue",
+      "lines": 856,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p13",
+      "title": "Глава 11: мир",
+      "note": "жители, книги, побочные задания",
+      "status": "queue",
+      "lines": 631,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p14",
+      "title": "Система",
+      "note": "меню, журнал заданий, бои, карточная игра",
+      "status": "queue",
+      "lines": 633,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p15",
+      "title": "Предметы, умения, монстры",
+      "note": "",
+      "status": "queue",
+      "lines": 1701,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p16",
+      "title": "Интерфейс и титры",
+      "note": "",
+      "status": "queue",
+      "lines": 1955,
+      "translated": 0,
+      "edited": 0
+    },
+    {
+      "id": "p17",
+      "title": "Комментарии разработчиков",
+      "note": "",
+      "status": "queue",
+      "lines": 292,
+      "translated": 0,
+      "edited": 0
+    }
+  ]
+}

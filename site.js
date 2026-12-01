@@ -580,10 +580,19 @@
       if (location.hash !== '#quiz') setTimeout(function () { box.scrollIntoView({ block: 'center' }); }, 50);
     }
   })();
-  /* ---------- прогресс перевода полной False Alice по главам (data/false-alice-progress.json) ---------- */
+  /* ---------- прогресс перевода по частям: data/false-alice-progress.json по умолчанию,
+     другой файл — атрибут data-fap-src на обёртке (карточка, страница) ---------- */
   (function () {
-    var els = document.querySelectorAll('[data-fap]');
-    if (!els.length || !window.fetch) return;
+    var all = document.querySelectorAll('[data-fap]');
+    if (!all.length || !window.fetch) return;
+    var groups = {};
+    Array.prototype.forEach.call(all, function (el) {
+      var w = el.closest ? el.closest('[data-fap-src]') : null;
+      var src = (w && w.getAttribute('data-fap-src')) || 'data/false-alice-progress.json';
+      (groups[src] = groups[src] || []).push(el);
+    });
+    Object.keys(groups).forEach(function (src) { load(src, groups[src]); });
+    function load(src, els) {
     var ST = { queue: 'в очереди', translate: 'перевод', edit: 'редактура', done: 'готово' };
     function pc(t, e, l) {
       if (!l) return 0;
@@ -594,9 +603,9 @@
     function num(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     function date(s) { var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? m[3] + '.' + m[2] + '.' + m[1] : ''; }
-    fetch('data/false-alice-progress.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+    fetch(src, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       var P = d.parts || [], L = 0, T = 0, E = 0, ch = 0, chDone = 0;
-      P.forEach(function (p) { L += p.lines; T += p.translated; E += p.edited; if (/^ch/.test(p.id)) { ch++; if (p.status === 'done') chDone++; } });
+      P.forEach(function (p) { L += p.lines; T += p.translated; E += p.edited; if (/^(ch|p)\d/.test(p.id)) { ch++; if (p.status === 'done') chDone++; } });
       /* правило сайта: общий % игры — 85–95 (озвучку и ролики не переводим); до выхода патча — не выше 85 */
       var total = Math.min(typeof d.total === 'number' ? d.total : pc(T, E, L), d.released ? 95 : 85);
       els.forEach(function (el) {
@@ -619,5 +628,6 @@
         }
       });
     }).catch(function () { /* остаётся статичная версия из HTML */ });
+    }
   })();
 })();

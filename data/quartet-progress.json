@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-01",
   "released": false,
-  "total": 54,
+  "total": 85,
   "parts": [
     {
       "id": "p01",
@@ -97,64 +97,64 @@
       "id": "p11",
       "title": "Глава 11: квесты Агаты, Александры и Корделии",
       "note": "",
-      "status": "translate",
+      "status": "done",
       "lines": 904,
-      "translated": 0,
-      "edited": 0
+      "translated": 904,
+      "edited": 904
     },
     {
       "id": "p12",
       "title": "Глава 11: квесты Зикарона и Николая",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 856,
-      "translated": 0,
-      "edited": 0
+      "translated": 856,
+      "edited": 856
     },
     {
       "id": "p13",
       "title": "Глава 11: мир",
       "note": "жители, книги, побочные задания",
-      "status": "queue",
+      "status": "done",
       "lines": 631,
-      "translated": 0,
-      "edited": 0
+      "translated": 631,
+      "edited": 631
     },
     {
       "id": "p14",
       "title": "Система",
       "note": "меню, журнал заданий, бои, карточная игра",
-      "status": "queue",
+      "status": "done",
       "lines": 633,
-      "translated": 0,
-      "edited": 0
+      "translated": 633,
+      "edited": 633
     },
     {
       "id": "p15",
       "title": "Предметы, умения, монстры",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 1701,
-      "translated": 0,
-      "edited": 0
+      "translated": 1701,
+      "edited": 1701
     },
     {
       "id": "p16",
       "title": "Интерфейс и титры",
       "note": "",
-      "status": "queue",
-      "lines": 1955,
-      "translated": 0,
-      "edited": 0
+      "status": "done",
+      "lines": 1010,
+      "translated": 1010,
+      "edited": 1010
     },
     {
       "id": "p17",
       "title": "Комментарии разработчиков",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 292,
-      "translated": 0,
-      "edited": 0
+      "translated": 292,
+      "edited": 292
     }
   ]
 }

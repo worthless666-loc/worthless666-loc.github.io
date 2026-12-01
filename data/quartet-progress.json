@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-01",
   "released": false,
-  "total": 32,
+  "total": 54,
   "parts": [
     {
       "id": "p01",
@@ -61,43 +61,43 @@
       "id": "p07",
       "title": "Глава 9",
       "note": "",
-      "status": "edit",
+      "status": "done",
       "lines": 490,
       "translated": 490,
-      "edited": 0
+      "edited": 490
     },
     {
       "id": "p08",
       "title": "Глава 10",
       "note": "",
-      "status": "translate",
+      "status": "done",
       "lines": 832,
-      "translated": 0,
-      "edited": 0
+      "translated": 832,
+      "edited": 832
     },
     {
       "id": "p09",
       "title": "Глава 11: сюжет и финал",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 1364,
-      "translated": 0,
-      "edited": 0
+      "translated": 1364,
+      "edited": 1364
     },
     {
       "id": "p10",
       "title": "Глава 11: квесты Жерома, Юны и Бена",
       "note": "",
-      "status": "queue",
+      "status": "done",
       "lines": 944,
-      "translated": 0,
-      "edited": 0
+      "translated": 944,
+      "edited": 944
     },
     {
       "id": "p11",
       "title": "Глава 11: квесты Агаты, Александры и Корделии",
       "note": "",
-      "status": "queue",
+      "status": "translate",
       "lines": 904,
       "translated": 0,
       "edited": 0

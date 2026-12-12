@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-08T00:40:00Z",
+  "updated": "2026-12-12T14:00:00Z",
   "mirrors": [
     "https://raw.githubusercontent.com/worthless666-loc/worthless666-loc.github.io/HEAD/launcher/games.json"
   ],
@@ -60,7 +60,9 @@
         ],
         "sha256": "f506edf7bdb1ae5b4a37eb62668d01c25771c25d3e8474f24b5fc5a14438debc",
         "size": 1358061,
-        "builds": [],
+        "builds": [
+          "26909430"
+        ],
         "notes": [
           "Исправлен род ещё в 28 репликах (Лайл, Эйрис, Лена, Хайпер, Алиса, Кизуна, Котари)",
           "Всё из 1.5: длинные субтитры, кнопка «Далее», «Кизуна» в плашке"

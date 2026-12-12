@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12T14:00:00Z",
+  "updated": "2026-12-12T15:00:00Z",
   "mirrors": [
     "https://raw.githubusercontent.com/worthless666-loc/worthless666-loc.github.io/HEAD/launcher/games.json"
   ],
@@ -9,15 +9,15 @@
     "min": 10
   },
   "launcher": {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "urls": [
-      "https://perevedeno.com/launcher/Perevedeno-Launcher-1.0.3.zip",
-      "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/launcher-v1.0.3/Perevedeno-Launcher-1.0.3.zip"
+      "https://perevedeno.com/launcher/Perevedeno-Launcher-1.0.4.zip",
+      "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/launcher-v1.0.4/Perevedeno-Launcher-1.0.4.zip"
     ],
-    "sha256": "a14413f4d312f1b7abcf9e16286eb11a4efe8df9402a6f41cbee929c98e4cf8d",
-    "size": 712387,
+    "sha256": "7b6cc4b976a105b24c975f24bfe4d8f64ec8c34d27a2982f051d787c82f76760",
+    "size": 712337,
     "notes": [
-      "Поддержка полной версии The False Alice"
+      "Если игра обновилась, а перевод под неё ещё не вышел, — понятное сообщение «Ждём обновление перевода» вместо повторной проверки файлов в Steam"
     ]
   },
   "games": [
@@ -51,21 +51,19 @@
       },
       "percent": 90,
       "patch": {
-        "version": "1.5.1",
-        "date": "2026-11-26",
+        "version": "1.5.2",
+        "date": "2026-12-12",
         "engine": "psru",
         "minLauncher": "0.5.1",
         "urls": [
-          "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/v1.5.1/Psycho-Sleuth_RU_Patcher.zip"
+          "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/v1.5.2/Psycho-Sleuth_RU_Patcher.zip"
         ],
-        "sha256": "f506edf7bdb1ae5b4a37eb62668d01c25771c25d3e8474f24b5fc5a14438debc",
-        "size": 1358061,
-        "builds": [
-          "26909430"
-        ],
+        "sha256": "23954116a4e1e8192e84024a33ff9c10e319f5d011c8afa8f443ca88cbd38eb3",
+        "size": 1356925,
+        "builds": [],
         "notes": [
-          "Исправлен род ещё в 28 репликах (Лайл, Эйрис, Лена, Хайпер, Алиса, Кизуна, Котари)",
-          "Всё из 1.5: длинные субтитры, кнопка «Далее», «Кизуна» в плашке"
+          "Перевод перенесён на версию игры от 10.12.2026",
+          "Переведены новые подписи Галереи: «Увеличить», «Масштаб»"
         ]
       }
     },

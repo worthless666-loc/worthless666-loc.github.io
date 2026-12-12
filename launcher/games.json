@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12T15:00:00Z",
+  "updated": "2026-12-12T16:00:00Z",
   "mirrors": [
     "https://raw.githubusercontent.com/worthless666-loc/worthless666-loc.github.io/HEAD/launcher/games.json"
   ],
@@ -9,15 +9,16 @@
     "min": 10
   },
   "launcher": {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "urls": [
-      "https://perevedeno.com/launcher/Perevedeno-Launcher-1.0.4.zip",
-      "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/launcher-v1.0.4/Perevedeno-Launcher-1.0.4.zip"
+      "https://perevedeno.com/launcher/Perevedeno-Launcher-1.0.5.zip",
+      "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/launcher-v1.0.5/Perevedeno-Launcher-1.0.5.zip"
     ],
-    "sha256": "7b6cc4b976a105b24c975f24bfe4d8f64ec8c34d27a2982f051d787c82f76760",
-    "size": 712337,
+    "sha256": "3124ad947b1f7ed979264d7db95fb8d83c1766d9031932021f022050e8b0c3d5",
+    "size": 722590,
     "notes": [
-      "Если игра обновилась, а перевод под неё ещё не вышел, — понятное сообщение «Ждём обновление перевода» вместо повторной проверки файлов в Steam"
+      "Перевод Quartet ставится прямо из лаунчера",
+      "Если игра обновилась, а перевод под неё ещё не вышел, — понятное сообщение «Ждём обновление перевода»"
     ]
   },
   "games": [
@@ -114,6 +115,52 @@
           "Кириллица в шрифтах игры"
         ],
         "build": "2.1"
+      }
+    },
+    {
+      "id": "quartet",
+      "name": "Quartet",
+      "tag": "",
+      "status": "ready",
+      "statusText": "Готово",
+      "kind": "Steam · ПК",
+      "description": "Пошаговая JRPG от Something Classic: четыре истории сходятся в одну",
+      "credit": "Арт: © Something Classic",
+      "page": "https://perevedeno.com/quartet.html",
+      "art": {
+        "url": "img/art-quartet.jpg",
+        "sha256": "ff22116106d30454dadb5ad28c419aaffc82108013d571430b70ad01c1c4ad5f",
+        "pos": "50% 30%"
+      },
+      "cover": {
+        "url": "img/cover-quartet.webp",
+        "sha256": "f4797be75f6b565a68e20bf10d31bf2480b019ae3a153dd7e7be455eb4b777a8"
+      },
+      "steam": {
+        "appid": "1307960"
+      },
+      "detect": {
+        "dataDirs": [
+          "Quartet_Data"
+        ],
+        "marker": "StreamingAssets/aa/StandaloneWindows64/default_scenes_all_11ddb8fb23731296c6fca1887efbd338.bundle"
+      },
+      "percent": 80,
+      "patch": {
+        "version": "1.0",
+        "date": "2026-12-12",
+        "engine": "qsru",
+        "minLauncher": "1.0.5",
+        "urls": [
+          "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/quartet-v1.0/Quartet-RU-Patcher-1.0.zip"
+        ],
+        "sha256": "592032818371e9db83d40c27c0e4368fb81ace79fe02a405962db8552bb2d7cf",
+        "size": 1329296,
+        "builds": [],
+        "notes": [
+          "Полный перевод: сюжет, интерфейс, бой, предметы, комментарии разработчиков",
+          "Имена персонажей и названия локаций — на английском, как в оригинале"
+        ]
       }
     }
   ]

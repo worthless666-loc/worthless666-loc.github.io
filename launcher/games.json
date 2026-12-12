@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12T16:00:00Z",
+  "updated": "2026-12-12T16:40:00Z",
   "mirrors": [
     "https://raw.githubusercontent.com/worthless666-loc/worthless666-loc.github.io/HEAD/launcher/games.json"
   ],
@@ -99,20 +99,19 @@
       },
       "percent": 90,
       "patch": {
-        "version": "1.0",
-        "date": "2026-11-27",
+        "version": "1.0.1",
+        "date": "2026-12-12",
         "engine": "faru",
         "minLauncher": "1.0.3",
         "urls": [
-          "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/fa-full-v1.0/False-Alice-RU-Patcher.zip"
+          "https://github.com/worthless666-loc/worthless666-loc.github.io/releases/download/fa-full-v1.0.1/False-Alice-RU-Patcher.zip"
         ],
-        "sha256": "e3de428a1673c2e324bfaf58feedf28da768c193f3e1c12d6bb4084386cc2527",
-        "size": 2108787,
+        "sha256": "977225d3fb4e8fe71f7cd389063f26a2987c4e4b8d1d8812501a5f76e0ca117e",
+        "size": 2112928,
         "builds": [],
         "notes": [
-          "Весь сюжет: 5 глав, ≈20 250 строк",
-          "Интерфейс и картинки меню на русском",
-          "Кириллица в шрифтах игры"
+          "Поддержка версии игры от 12.12.2026 (обновление Steam)",
+          "Три реплики поправлены под новый английский текст"
         ],
         "build": "2.1"
       }
